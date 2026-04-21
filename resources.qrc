@@ -1,0 +1,9 @@
+
+<RCC>
+    <qresource prefix="/res">  <!-- prefix 是资源访问前缀，可自定义 -->
+        <file>resources/哎呀妈呀.png</file>    <!-- 资源文件相对路径 -->
+        <file>resources/拽起来了.png</file>
+        <file>models/hand_landmarker.task</file>
+
+    </qresource>
+</RCC>

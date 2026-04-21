@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# 运行/调试产物（路径相对项目根，见 main.py）
+debug/
+models/*
+!models/README.md
+
+# 本地下载的权重（体积大，勿提交）
+*.pt
+
+# IDE
+.idea/
+.vscode/
